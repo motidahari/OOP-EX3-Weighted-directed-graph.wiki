@@ -77,7 +77,8 @@ plot_graph()            |Display the graph in a graphics window.|
 
     def __init__(self, graph=None):
         """
-            GraphAlgo implements the interface GraphAlgoInterface. The different methods to be performed on a directed weighted graph such as the shortest path from two given vertices (Dijkstra's algorithm), determine how many SCC (strongly connected component) exists in the graph. exploration of the graph with a BFS algorithm. Other methods such as save/load a graph into a JSON file format,
+            GraphAlgo implements the interface GraphAlgoInterface. The different methods to be performed on a directed weighted graph such as the shortest path from two given vertices (Dijkstra's algorithm), determine how many SCC (strongly connected component) exists in the graph. 
+exploration of the graph with a BFS algorithm. Other methods such as save/load a graph into a JSON file format,
             As well as a method for a user GUI.
             """
 
