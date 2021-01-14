@@ -1,6 +1,4 @@
 
-# class DiGraph:
-
 This class represents the DS of a GraphInteface using several dictionaries.
 * V = a dictionary to represent the vertices in the graph in a format of {key: integer,value: Node}.
 * Nin = A dictionary to represent each node predecessors (inverted arrows) that are connected to it in a format of {key: integer,value: 
