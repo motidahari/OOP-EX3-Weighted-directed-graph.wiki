@@ -86,22 +86,3 @@ splitPos()              |Splits the string received from a json file to the pos 
 plot_graph()            |Display the graph in a graphics window.|O(V+E)
 
 
-###Graphs visuilazations and Comparisons:
-
-* *Red = JAVA*
-* *Dark Blue = Our python implementation* 
-* *Light Blue = python networkX* 
-
-
-![alt-text](Graphs&Comparisons/ShortestPath.jpeg)
-
-
-
-![alt-text](Graphs&Comparisons/ConnectedCopmponent.jpeg)
-
-
-![alt-text](Graphs&Comparisons/ConnectedComponents.jpeg)
- 
-
-
-![alt-text](Graphs&Comparisons/1.jpeg)
