@@ -133,16 +133,3 @@ __str__()               |Returns a String representing the graph |self
       size e_size =  5
       size get_mc =  16
 
-
-
-      
-        
-
-
-
-
-
-
-
-
-
